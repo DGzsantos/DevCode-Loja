@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Base Premium | Sobre</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>
+        // Configuração do Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4f46e5',
+                        'secondary': '#1f2937',
+                        'light': '#f9fafb',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-light text-secondary">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full bg-white shadow-md z-50 transition duration-300"></header>
+    
+    <main class="pt-20">
+        <div class="container mx-auto px-6 py-12 md:py-24">
+            <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-xl shadow-xl animate-fade-in">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-6 text-primary">Nossa História</h1>
+                <p class="text-lg mb-6">
+                    A **Loja Base Premium** nasceu com a missão de trazer produtos de alta qualidade e design diferenciado para nossos clientes. Acreditamos que o estilo e a funcionalidade devem andar de mãos dadas, oferecendo uma experiência de compra transparente e satisfatória.
+                </p>
+                <h2 class="text-3xl font-bold mb-4 mt-8">Visão e Valores</h2>
+                <ul class="list-disc list-inside text-lg space-y-2 ml-4">
+                    <li><strong class="text-primary">Qualidade Inquestionável:</strong> Selecionamos apenas os melhores materiais e fornecedores.</li>
+                    <li><strong class="text-primary">Design Moderno:</strong> Foco em linhas limpas, minimalismo e elegância.</li>
+                    <li><strong class="text-primary">Atendimento Excepcional:</strong> Nosso contato via WhatsApp garante a proximidade com você.</li>
+                </ul>
+                <a href="contato.html" class="mt-10 inline-block bg-secondary hover:bg-gray-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Fale Conosco
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer id="main-footer"></footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

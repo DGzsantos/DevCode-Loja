@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15
+    container_name: devcode-db
+    restart: always
+    environment:
+      POSTGRES_USER: devcode_user
+      POSTGRES_PASSWORD: devcode_password
+      POSTGRES_DB: devcode_ecommerce
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgres_data:/var/lib/postgresql/data

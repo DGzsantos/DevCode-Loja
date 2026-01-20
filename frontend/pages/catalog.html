@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Base Premium | Catálogo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>
+        // Configuração do Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4f46e5',
+                        'secondary': '#1f2937',
+                        'light': '#f9fafb',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-light text-secondary">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full bg-white shadow-md z-50 transition duration-300"></header>
+    
+    <main class="pt-20">
+        <div class="container mx-auto px-6 py-12">
+            <h1 class="text-4xl font-extrabold mb-8 text-center">Catálogo de Produtos</h1>
+
+            <div class="lg:flex lg:space-x-8">
+                
+                <aside class="lg:w-1/4 mb-8 lg:mb-0 p-6 bg-white rounded-xl shadow-lg h-fit sticky top-24">
+                    <h3 class="text-2xl font-semibold mb-6 border-b pb-3">Filtrar por Categoria</h3>
+                    <div id="category-filters" class="flex flex-wrap gap-3 lg:flex-col lg:gap-2">
+                        </div>
+                </aside>
+
+                <div class="lg:w-3/4">
+                    <div id="product-catalogue-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                        <p class="col-span-full text-center text-gray-500" id="loading-message">Carregando catálogo...</p>
+                    </div>
+                    <p class="text-center text-gray-500 mt-10 hidden" id="no-products-message">Nenhum produto encontrado na categoria selecionada.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="cart-sidebar" class="fixed right-0 top-0 h-full w-full md:w-96 bg-white shadow-2xl z-[60] transform translate-x-full transition-transform duration-500 ease-in-out p-6 overflow-y-auto">
+        <div id="cart-content">
+            </div>
+    </div>
+
+    <button id="open-cart-btn" class="fixed bottom-6 right-6 bg-primary hover:bg-indigo-600 text-white p-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110 z-50" aria-label="Abrir Carrinho">
+        🛒<span id="cart-item-count" class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-red-100 transform translate-x-1/2 -translate-y-1/2 bg-red-600 rounded-full">0</span>
+    </button>
+    
+    <script src="assets/js/produtos.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* Esconde qualquer elemento que só o admin pode ver */
+.admin-only {
+    display: none !important;
+}
+
+/* Quando o JS identificar que é admin, ele vai colocar essa classe no corpo do site */
+body.modo-admin .admin-only {
+    display: block !important;
+}
+
+/* Um estilo para destacar os botões de edição */
+.btn-edit {
+    background: #ffc107;
+    color: black;
+}
+.btn-edit:hover{
+    background: #aa8104;
+}
+.btn-delete {
+    background: #dc3545;
+    color: black;
+}
+.btn-delete:hover{
+    background: #a52834;
+}

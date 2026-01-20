@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Douglas - DevCode</title>
+    <!--ICONS AWESOME AND BOOTSTRAP-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!--GOOGLE FONTS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!--CSS ESTILIZATION-->
+    <link rel="stylesheet" href="/frontend/public/assets/styles/style.css">
+    <link rel="stylesheet" href="/frontend/public/assets/styles/other.css">
+</head>
+
+<body class="body">
+    <header id="header" class="header">
+        <div class="header-logo">
+            <a href="index.html" style="color: black;">
+                <span style="color: #002fff">DevCode</span> Outlet
+            </a>
+        </div>
+        <div class="header-interation">
+            <a href="index.html">Início</a>
+            <a href="/frontend/pages/catalog.html">Catálogo</a>
+            <a href="/frontend/pages/about.html">Sobre</a>
+            <a href="/frontend/pages/contact.html">Contato</a>
+        </div>
+        <div class="login-icon">
+            <a href="login.html"><i class="fa-regular fa-user" style="color: #ffffff;"></i></a>
+            <a href="index.html" id="logout"><i class="bi bi-box-arrow-right" style="color: #ffffff;"></i></a>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="main-step1">
+            <div class="main-msg">
+                <h1>Qualidade Premium ao Seu Alcance</h1>
+                <p>Descubra nossa coleção exclusiva. Design, Durabilidade e Estilo.</p>
+                <button class="btn-catalog">
+                    <a href="/frontend/pages/catalog.html">Ver Catálogo Completo</a>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <div class="main-step2">
+        <div class="main-container">
+            <h2>Destaques da Semana</h2>
+            <div class="ctn-add">
+                <button class="btn-add admin-only">+ Adicionar Novo Produto</button>
+            </div>
+            <div id="produtos" class="produtos">
+                <p id="loading-message">Carregando produtos...</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3 class="footer-title">DevCode Loja</h3>
+                <p class="footer-text">Moda com propósito. Vista a qualidade que merece.</p>
+            </div>          
+            <div class="footer-box">
+                <h4 class="footer-title">Informações</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Sustentabilidade</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-box">
+                <h4 class="footer-title">Ajuda</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Central de Ajuda</a></li>
+                    <li><a href="#">Política de Troca</a></li>
+                    <li><a href="#">Política de Frete</a></li>
+                    <li><a href="#">Guia de Tamanhos</a></li>
+                </ul>
+            </div>
+            <div class="footer-box">
+                <h4 class="footer-title">Fale Conosco</h4>
+                <p class="footer-text">Email: contato@devcodeloja.com</p>
+                <p class="footer-text">Tel: (XX) X XXXX-XXXX</p>
+                <div class="social-icons">
+                    <a href="#" id="instagram" class="social-icon"><i class="fa-brands fa-instagram" style="color: #ffffff;"></i></a>
+                    <a href="#" id="whatsapp" class="social-icon"><i class="fa-brands fa-whatsapp" style="color: #ffffff;"></i></a>
+                    <a href="#" class="social-icon">X</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="payment-icons">
+                Formas de pagamento
+            </div>
+            <p>&copy; 2025 DevCode Loja. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/frontend/public/assets/scripts/products.js"></script>
+    <script src="/frontend/public/assets/scripts/script.js"></script>
+</body>
+</html>
